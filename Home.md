@@ -7,7 +7,7 @@ This wiki describes how to develop, configure and use this application.
 ## Configuring the application
 
 * [Setting up the configuration](General-information-about-configuring-the-application)
-* [OKTA configuration](OKTA-configuration)
+* [okta configuration](OKTA-configuration)
 
 ## Developers
 
