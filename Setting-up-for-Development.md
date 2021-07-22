@@ -1,5 +1,7 @@
 # Before you start up the development environment
 
+
+
 There are some things you need to do before you can start developing this application:
 
 1. Get Describo UI plugins
