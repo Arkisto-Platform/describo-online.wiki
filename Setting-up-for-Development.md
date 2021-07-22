@@ -1,7 +1,3 @@
-# Before you start up the development environment
-
-
-
 There are some things you need to do before you can start developing this application:
 
 1. Get Describo UI plugins
@@ -51,3 +47,7 @@ By default, an okta session only lasts one hour. To change this do the following
 -   Navigate to Access Policies
 -   edit the Default Policy > Default Policy Rule
 -   change `Access token lifetime is` to something more sensible like 8 hours
+
+## 5. Create a configuration file
+
+Follow the documentation at [configuring the application](General-information-about-configuring-the-application).
