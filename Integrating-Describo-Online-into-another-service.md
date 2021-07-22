@@ -1,5 +1,3 @@
-## Integrating Describo Online into another service
-
 Describo Online can function in a mode where authentication is effectively delegated to another
 service. In this mode, okta auth is bypassed for a given session. 
 
