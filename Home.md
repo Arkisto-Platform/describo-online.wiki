@@ -9,5 +9,6 @@ This wiki describes how to develop, configure and use this application.
 * [Setting up for development](setting-up-for-development)
 * [Starting the development environment](starting-the-development-environment)
 * [Running the API tests in watch mode](running-the-API-tests-in-watch-mode)
+* [Updating type definitions](Updating-type-definitions)
 
 ## Production users
