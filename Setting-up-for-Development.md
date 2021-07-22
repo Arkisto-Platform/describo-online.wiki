@@ -15,6 +15,12 @@ development machine. You should have a structure like:
 ```
 .../describo-online
 .../describo-ui-plugins
-
-    ** It is crucial that these two repo's are sibling folders.
 ```
+**It is crucial that these two repo's are sibling folders.**
+
+### 2. Register your application with Microsoft
+
+Follow the documentation at
+[https://github.com/arkisto-platform/describo-ui-plugins/tree/master/onedrive](https://github.com/arkisto-platform/describo-ui-plugins/tree/master/onedrive).
+Specifically, the section `Setting up Azure`.
+    
