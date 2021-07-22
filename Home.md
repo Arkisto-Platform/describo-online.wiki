@@ -4,6 +4,9 @@ Describo Online is a tool to describe folders of content as [Research Object Cra
 
 This wiki describes how to develop, configure and use this application.
 
+## Configuring the application
+
+
 ## Developers
 
 * [Setting up for development](setting-up-for-development)
