@@ -1,5 +1,3 @@
-# Running the API tests in watch mode
-
 If you want to run the tests in watch mode you need to:
 
 -   [start the development environment](starting-the-development-environment)
