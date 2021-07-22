@@ -11,3 +11,7 @@ The ui configuration enables setting:
 - `logo`: a logo to be used - makes sense to leave this as the ro-crate logo
 - `maxSessionLifetime`: length of time a user session is active - in seconds
 - `maxEntitiesPerTemplate`: the maximum number of entities that can be defined in a crate to be saved as a template
+- `services`: configuration required for the enabled services
+  - `okta`: configuration required for the okta auth - see ... for more information
+  - `onedrive`: configuration required to use onedrive as a backend - see ... for more information
+  - `owncloud`: configuration required to use owncloud as a backend - see ... for more information
