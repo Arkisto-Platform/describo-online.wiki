@@ -7,6 +7,6 @@ This wiki describes how to develop, configure and use this application.
 ## Developers
 
 * [Setting up for development](setting-up-for-development)
-
+* [Starting the development environment](starting-the-development-environment)
 
 ## Production users
