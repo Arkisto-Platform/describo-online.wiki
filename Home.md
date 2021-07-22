@@ -6,6 +6,7 @@ This wiki describes how to develop, configure and use this application.
 
 ## Developers
 
+* [Setting up for development](setting-up-for-development)
 
 
 ## Production users
