@@ -1,4 +1,8 @@
-The owncloud configuration is in two parts: a ui section and an api section. If you don't have the ui section then the toggle to use owncloud as a backend will not show in the interface. However, as part of the oauth transaction happens on the API and requires a `clientSecret` the configuration is defined in the api services section.
+The owncloud configuration is in two parts: a ui section and an api section. 
+
+**If you don't have the ui section then the toggle to use owncloud as a backend will not show in the interface.**
+
+Further, since part of the oauth transaction happens on the API and requires a `clientSecret` the configuration is defined in the api services section.
 
 ```
 {
