@@ -9,6 +9,7 @@ This wiki describes how to develop, configure and use this application.
 * [Setting up the configuration](General-information-about-configuring-the-application)
 * [okta configuration](OKTA-configuration)
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
+* [ownCloud configuration](Owncloud-configuration)
 
 ## Developers
 
