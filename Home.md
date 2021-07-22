@@ -1,0 +1,11 @@
+# Describo Online
+
+Describo Online is a tool to describe folders of content as [Research Object Crates](https://www.researchobject.org/ro-crate/).
+
+This wiki describes how to develop, configure and use this application.
+
+## Developers
+
+
+
+## Production users
