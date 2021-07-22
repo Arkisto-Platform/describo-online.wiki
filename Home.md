@@ -21,3 +21,5 @@ This wiki describes how to develop, configure and use this application.
 * [Building production containers](building-production-containers)
 
 ## Production users
+
+* [Deploying describo online into production](Deploying-describo-online-into-production)
