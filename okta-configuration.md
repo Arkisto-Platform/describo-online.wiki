@@ -1,5 +1,3 @@
-# okta configuration
-
 Authentication for describo is provided by Okta. The configuration required to use okta as an auth service is defined in the UI configuration as it is all handled by the user interface in the browser.
 
 ```
