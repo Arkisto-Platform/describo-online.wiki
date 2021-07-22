@@ -13,5 +13,5 @@ The ui configuration enables setting:
 - `maxEntitiesPerTemplate`: the maximum number of entities that can be defined in a crate to be saved as a template
 - `services`: configuration required for the enabled services
   - `okta`: configuration required for the okta auth - see [OKTA configuration](okta-configuration) for more information
-  - `onedrive`: configuration required to use onedrive as a backend - see ... for more information
-  - `owncloud`: configuration required to use owncloud as a backend - see ... for more information
+  - `onedrive`: configuration required to use onedrive as a backend - see [onedrive configuration](Microsoft-OneDrive-configuration) for more information
+  - `owncloud`: configuration required to use owncloud as a backend - see [owncloud configuration](Owncloud-configuration) for more information
