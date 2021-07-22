@@ -1,5 +1,3 @@
-# General information about configuring the application
-
 Describo Online is driven by a configuration file. Copy the example at [https://github.com/Arkisto-Platform/describo-online/blob/master/configuration/example-configuration.json](https://github.com/Arkisto-Platform/describo-online/blob/master/configuration/example-configuration.json) to get started.
 
 The config file contains two sections: `ui` and `api`. Each section defines configuration for the relevant component: ui or api.
