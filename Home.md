@@ -10,7 +10,7 @@ This wiki describes how to develop, configure and use this application.
 * [okta configuration](OKTA-configuration)
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
 * [ownCloud configuration](Owncloud-configuration)
-* [Integrating describo online into an external service](/Integrating-Describo-Online-into-another-service)
+* [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
 
 ## Developers
 
