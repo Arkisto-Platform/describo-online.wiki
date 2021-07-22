@@ -1,5 +1,3 @@
-# Developing the application
-
 The application is developed inside docker containers. To get started:
 
 ```
