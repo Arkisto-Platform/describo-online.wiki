@@ -1,5 +1,3 @@
-# Microsoft OneDrive configuration
-
 ```
 "ui": {
     ...
