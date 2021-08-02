@@ -1,7 +1,7 @@
 This follows on from [Integrating Describo into another service](Integrating-Describo-Online-into-another-service).
 
-Assuming you've deployed the owncloud application (or something like it) you can have describo automatically connect to the owncloud service and load a specified folder. To do that 
-3the session data you POST to describo must be as follows:
+## Setting up a new session
+Assuming you've deployed the owncloud application (or something like it) you can have describo automatically connect to the owncloud service and load a specified folder. To do that the session data you POST to describo must be as follows:
 
 * `email`: the email address of the user for whom to create a session
 * `name`: the users' name,
@@ -42,3 +42,7 @@ api_1   |     }
 api_1   |   }
 api_1   | }
 ```
+
+## Updating an existing session
+
+To update the owncloud data in an existing session (for example, the access_token) `PUT` the same data as above to `https://{describo-online}/api/session/application/{sessionId}` (notice the sessionId param on the end).
