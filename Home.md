@@ -8,15 +8,15 @@ This wiki describes how to develop, configure and use this application.
 
 * [Setting up the configuration](General-information-about-configuring-the-application)
 
-## Setting up authentication providers
+### Setting up authentication providers
 * [okta configuration](OKTA-configuration)
 
-## Setting up backends
+### Setting up backends
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
 * [Allowing ownCloud as a backend](Allowing-ownCloud-as-a-backend)
 * [Allowing S3 as a backend](Allowing-S3-as-a-backend-for-describo)
 
-## Integrating Describo into other services
+### Integrating Describo into other services
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
 * [Integrating describo online into owncloud](Integrating-Describo-Online-into-owncloud)
 
