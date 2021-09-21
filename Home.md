@@ -12,6 +12,7 @@ This wiki describes how to develop, configure and use this application.
 * [ownCloud configuration](Owncloud-configuration)
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
 * [Integrating describo online into owncloud](Integrating-Describo-Online-into-owncloud)
+* [Allowing S3 as a backend](Allowing-S3-as-a-backend-for-describo)
 
 ## Developers
 
