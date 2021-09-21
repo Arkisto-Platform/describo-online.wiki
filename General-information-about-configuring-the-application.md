@@ -13,3 +13,4 @@ The ui configuration enables setting:
   - `okta`: configuration required for the okta auth - see [OKTA configuration](okta-configuration) for more information
   - `onedrive`: configuration required to use onedrive as a backend - see [onedrive configuration](Microsoft-OneDrive-configuration) for more information
   - `owncloud`: configuration required to use owncloud as a backend - see [owncloud configuration](Owncloud-configuration) for more information
+  - `s3`: configuration required to use S3 as a backend - see [s3 configuration](Allowing-S3-as-a-backend-for-describo) for more information
