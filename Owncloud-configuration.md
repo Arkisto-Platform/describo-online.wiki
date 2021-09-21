@@ -9,7 +9,7 @@ Further, since part of the oauth transaction happens on the API and requires a `
     "ui": {
         ...
         "services": {
-            "owncloud": {}
+            "owncloud": true
             ...
         }
     },
