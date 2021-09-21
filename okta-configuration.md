@@ -2,7 +2,7 @@ Authentication for describo is provided by Okta. The configuration required to u
 
 ```
 "ui": {
-    ...
+    "login": "okta",
     "services": {
          "okta": {
               "domain": "https://{okta_domain}",
@@ -18,4 +18,4 @@ After you've configured okta as per [the notes](https://github.com/Arkisto-Platf
 
 ## Disable Okta authentication
 
-Removing this section from the config file will totally disable okta authentication.
+Setting `login: ''` (empty string or false) and removing the okta section from the config file will totally disable okta authentication.
