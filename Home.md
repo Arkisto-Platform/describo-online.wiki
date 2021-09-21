@@ -9,10 +9,11 @@ This wiki describes how to develop, configure and use this application.
 * [Setting up the configuration](General-information-about-configuring-the-application)
 * [okta configuration](OKTA-configuration)
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
-* [ownCloud configuration](Owncloud-configuration)
+* [Allowing ownCloud as a backend](Owncloud-configuration)
+* [Allowing S3 as a backend](Allowing-S3-as-a-backend-for-describo)
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
 * [Integrating describo online into owncloud](Integrating-Describo-Online-into-owncloud)
-* [Allowing S3 as a backend](Allowing-S3-as-a-backend-for-describo)
+
 
 ## Developers
 
