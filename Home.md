@@ -19,7 +19,7 @@ This wiki describes how to develop, configure and use this application.
 ### Integrating Describo into other services
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
 * [Integrating describo online into owncloud](Integrating-Describo-Online-into-owncloud)
-
+* [Setting up an S3 backend session from an external service](Setting-up-an-S3-backend-session-from-another-application)
 
 ## Developers
 
