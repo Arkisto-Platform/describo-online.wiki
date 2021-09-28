@@ -1,1 +1,1 @@
-See [api/scripts/README.md](https://github.com/Arkisto-Platform/describo-online/blob/master/api/scripts/README.md) for detailed instructions on how to update type definitions.
+Type definitions for describo are built using the code at [https://github.com/Arkisto-Platform/arkisto-type-definitions](https://github.com/Arkisto-Platform/arkisto-type-definitions).
