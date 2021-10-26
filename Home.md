@@ -15,6 +15,7 @@ This wiki describes how to develop, configure and use this application.
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
 * [Allowing ownCloud as a backend](Allowing-ownCloud-as-a-backend)
 * [Allowing S3 as a backend](Allowing-S3-as-a-backend-for-describo)
+* [Allowing Reva as a backend](Allowing-reva-as-a-backend-for-describo)
 
 ### Integrating Describo into other services
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
