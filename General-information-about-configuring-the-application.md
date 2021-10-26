@@ -7,6 +7,7 @@ The config file contains two sections: `ui` and `api`. Each section defines conf
 The ui configuration enables setting:
 - `siteName`: the name of the site
 - `logo`: a logo to be used - makes sense to leave this as the ro-crate logo
+- `login`: "okta" || "". If set to empty string all login capabilities will be disabled
 - `maxSessionLifetime`: length of time a user session is active - in seconds
 - `maxEntitiesPerTemplate`: the maximum number of entities that can be defined in a crate to be saved as a template
 - `services`: configuration required for the enabled services
