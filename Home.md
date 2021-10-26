@@ -6,6 +6,8 @@ This wiki describes how to develop, configure and use this application.
 
 ## Configuring the application
 
+When setting up a describo deployment, start from the [example configuration](https://github.com/Arkisto-Platform/describo-online/blob/master/configuration/example-configuration.json).
+
 * [Setting up the configuration](General-information-about-configuring-the-application)
 
 ### Setting up authentication providers
