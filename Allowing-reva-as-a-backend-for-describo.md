@@ -9,13 +9,22 @@ The reva configuration is a ui configuration.
     "ui": {
         ...
         "services": {
-            "reva": [{ "name": "home", "url": "http://reva-gateway:19001/remote.php/webdav/" }]
-            ...
+            "reva": [
+                { "name": "Reva Development", "gateway": "reva-gateway:19000", "mode": "api" },
+                {
+                    "name": "Reva Rclone Development",
+                    "gateway": "reva-gateway:19000",
+                    "webdav": "http://reva-gateway:19001/remote.php/webdav",
+                    "mode": "rclone"
+                }
+            ]
         }
     },
     }
 }
 ```
 
+* `mode`: api | rclone: If api then access will be via the cs3apis otherwise rclone will be used to talk to the IOP
 * `name`: whatever you want,
-* `url`: the url to the reva instance users should be able to talk to - required.
+* `gateway`: the host:port to the reva instance users should be able to talk to - required.
+* `webdav`: if mode == rclone then you must also provide the URL to the webdav endpoint. Note the port is different to the gateway port.
