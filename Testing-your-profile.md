@@ -1,0 +1,1 @@
+Describo has an administrator console whereby you can test the profile you've crafted before deploying it for use. Log in to `http:{your describo instance}/admin` with the admin password you set on the API Container and paste your profile into the code editor which will then validate it and report errors.
