@@ -23,6 +23,46 @@ The metadata section describes this profile. It must have `name,description and 
 
 This section contains class definitions a user can use in their dataset description.
 
+### Class Definitions
+
+A class definition can be as simple as the following:
+
+```
+{
+    ...
+    "classes": {
+        "Dataset": {
+            "definition": "override",
+            "subClassOf": [],
+            "inputs": [
+                {
+                    "id": "https://schema.org/name",
+                    "name": "name",
+                    "label": "Title",
+                    "help": "The name of this dataset",
+                    "required": true,
+                    "multiple": false,
+                    "type": ["Text"]
+                }
+            ]
+       }
+    }
+}
+```
+
+* The name of the class is the property name: e.g. `Dataset`
+* This class definition is set to `override`. This means the whole definition will come from this profile. If the definition was set to `inherit` Then the inputs defined here would be joined in with the inputs defined for a Dataset at schema.org. That is, `inherit` allows you to augment the schema.org definition with additional properties.
+* `subClassOf` determines the parental hierarchy of this class. Describo will join in the properties from all parents when building this class definition. In this example, given that the definition is set to override, this Dataset will only have a single property `name`.
+* name / id: The short name and the URL to the definition of this property respectively. You can reference properties in other ontologies this way.
+* label: The property label to display in the UI. This is optional.
+* help: Help text defining the type of data the property can accept.
+* required: Whether a value is required to be defined for this property.
+* multiple: Whether this property should have a single value or an array of values.
+* type: This is described in the next section in detail.
+
+### Types
+
+
 ## Enabled Classes
 
 An array of classes that the user can use. Users will not be allowed to create classes other than those in this list.
