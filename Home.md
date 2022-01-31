@@ -25,6 +25,12 @@ When setting up a describo deployment, start from the [example configuration](ht
 * [Integrating describo online into owncloud](Integrating-Describo-Online-into-owncloud)
 * [Setting up an S3 backend session from an external service](Setting-up-an-S3-backend-session-from-another-application)
 
+## Profiles - for Describo administrators
+
+* [Writing a domain specific profile](Writing-a-domain-specific-profile)
+* [Testing your profile](Testing-your-profile)
+* [Deploying your profile](Deploying-your-profile)
+
 ## Developers
 
 * [Setting up for development](setting-up-for-development)
