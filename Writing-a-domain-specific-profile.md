@@ -71,11 +71,11 @@ A class definition can be as simple as the following:
     definition is set to override, this Dataset will only have a single property `name`.
 -   name / id: The short name and the URL to the definition of this property respectively. You can
     reference properties in other ontologies this way.
--   label: The property label to display in the UI. This is optional.
--   help: Help text defining the type of data the property can accept.
--   required: Whether a value is required to be defined for this property.
--   multiple: Whether this property should have a single value or an array of values.
--   type: This is described in the next section in detail.
+-   `label`: The property label to display in the UI. This is optional.
+-   `help`: Help text defining the type of data the property can accept.
+-   `required`: Whether a value is required to be defined for this property.
+-   `multiple`: Whether this property should have a single value or an array of values.
+-   `type`: This is described in the next section in detail.
 
 ### Types
 
