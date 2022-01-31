@@ -12,6 +12,7 @@ When setting up a describo deployment, start from the [example configuration](ht
 
 ### Setting up authentication providers
 * [okta configuration](OKTA-configuration)
+* [reva configuration](Reva-configuration)
 
 ### Setting up backends
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
