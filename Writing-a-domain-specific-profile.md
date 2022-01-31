@@ -1,6 +1,16 @@
-Describo profiles are a way to limit what your users can describe. By default, Describo makes available all of Schema.org. Often times we don't want to expose all of this to our users so profiles are a way for a community to tell Describo exactly what users are allowed to describe.
+
+  - [Metadata](#metadata)
+  - [Classes](#classes)
+    - [Class Definitions](#class-definitions)
+    - [Types](#types)
+  - [Enabled Classes](#enabled-classes)
+
+Describo profiles are a way to limit what your users can describe. By default, Describo makes
+available all of Schema.org. Often times we don't want to expose all of this to our users so
+profiles are a way for a community to tell Describo exactly what users are allowed to describe.
 
 Profiles are composed of three main sections:
+
 ```
 {
     "metadata": {
@@ -17,7 +27,8 @@ Profiles are composed of three main sections:
 
 ## Metadata
 
-The metadata section describes this profile. It must have `name,description and version` properties. Name and description can contain free text whilst version must be a number.
+The metadata section describes this profile. It must have `name,description and version` properties.
+Name and description can contain free text whilst version must be a number.
 
 ## Classes
 
@@ -50,19 +61,60 @@ A class definition can be as simple as the following:
 }
 ```
 
-* The name of the class is the property name: e.g. `Dataset`
-* This class definition is set to `override`. This means the whole definition will come from this profile. If the definition was set to `inherit` Then the inputs defined here would be joined in with the inputs defined for a Dataset at schema.org. That is, `inherit` allows you to augment the schema.org definition with additional properties.
-* `subClassOf` determines the parental hierarchy of this class. Describo will join in the properties from all parents when building this class definition. In this example, given that the definition is set to override, this Dataset will only have a single property `name`.
-* name / id: The short name and the URL to the definition of this property respectively. You can reference properties in other ontologies this way.
-* label: The property label to display in the UI. This is optional.
-* help: Help text defining the type of data the property can accept.
-* required: Whether a value is required to be defined for this property.
-* multiple: Whether this property should have a single value or an array of values.
-* type: This is described in the next section in detail.
+-   The name of the class is the property name: e.g. `Dataset`
+-   This class definition is set to `override`. This means the whole definition will come from this
+    profile. If the definition was set to `inherit` Then the inputs defined here would be joined in
+    with the inputs defined for a Dataset at schema.org. That is, `inherit` allows you to augment
+    the schema.org definition with additional properties.
+-   `subClassOf` determines the parental hierarchy of this class. Describo will join in the
+    properties from all parents when building this class definition. In this example, given that the
+    definition is set to override, this Dataset will only have a single property `name`.
+-   name / id: The short name and the URL to the definition of this property respectively. You can
+    reference properties in other ontologies this way.
+-   label: The property label to display in the UI. This is optional.
+-   help: Help text defining the type of data the property can accept.
+-   required: Whether a value is required to be defined for this property.
+-   multiple: Whether this property should have a single value or an array of values.
+-   type: This is described in the next section in detail.
 
 ### Types
 
+The types property tells Describo what type of data can be provided for this property. It can be an
+array of classes like `["Person", "Organisation"]` or simple data types like
+`["Text", "Number", "Date"]`.
+
+The simple data types you can define for a type are as follows:
+
+-   Text: a simple text box
+-   TextArea: a simple text area box
+-   Number: A number input
+-   Date: A date input
+-   DateTime: A date time input
+-   Time: A time input
+-   Select: A control where the user can select from a number of predefined options:
+
+```
+{
+    ...
+    "type": ["Select"],
+    "values": [
+        "Yes = in copyright",
+        "No - out of copyright",
+    ]
+},
+```
+
+-   Value: A control where a specified value is set for a property
+
+```
+{
+    ...
+    "type": "Value",
+    "value": "red"
+}
+```
 
 ## Enabled Classes
 
-An array of classes that the user can use. Users will not be allowed to create classes other than those in this list.
+An array of classes that the user can use. Users will not be allowed to create classes other than
+those in this list.
