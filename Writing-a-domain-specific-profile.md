@@ -91,6 +91,10 @@ The simple data types you can define for a type are as follows:
 -   Date: A date input
 -   DateTime: A date time input
 -   Time: A time input
+-   URL: Allows the user to input a URL and the component will return:
+```
+{ @id: ${URL}, @type: 'URL' }
+```
 -   Select: A control where the user can select from a number of predefined options:
 
 ```
@@ -104,6 +108,22 @@ The simple data types you can define for a type are as follows:
 },
 ```
 
+-   SelectURL: A control where the user can select from a number of predefined URLs and get back a URL object:
+
+```
+{
+    ...
+    "type": ["SelectURL"],
+    "values": [
+        "http://schema.org",
+    ]
+},
+```
+
+returns:
+```
+{ @id: ${URL}, @type: 'URL' }
+```
 -   Value: A control where a specified value is set for a property
 
 ```
