@@ -36,10 +36,10 @@ Describo can POST the crate back to your application whenever it saves the data 
 
 ## Testing this out
 
-There is a file called [test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html) that you can use to test out this capability. Configure describo to allow an external party to create a session then copy the session id into line 10 of the file (update the value of the Authorization header). Be sure to change the host in line 7 the URL of your service. Then, start an nginx container in this folder viz:
+There is a file called [test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html) that you can use to test out this capability. Configure describo to allow an external party to create a session then copy the session id into line 10 of the file (update the value of the Authorization header). Be sure to change the host in line 7 to the URL of your service. Then, start an nginx container in this folder viz:
 
 ```
 docker run -it  --rm  -v $PWD:/usr/share/nginx/html:ro -p 8080:80 nginx:latest
 ```
 
-And open [http://localhost:8080/test-iframe-mode.html](http://localhost:8080/test-iframe-mode.html) in your browser. If all is well describo should load into an iframe.
+Finally, open [http://localhost:8080/test-iframe-mode.html](http://localhost:8080/test-iframe-mode.html) in your browser. If all is well describo should load into an iframe.
