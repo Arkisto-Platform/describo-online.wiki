@@ -120,10 +120,21 @@ The simple data types you can define for a type are as follows:
 },
 ```
 
-returns:
+-   SelectObject: A control where the user can select from a number of complete objects defined in the profile:
+
 ```
-{ @id: ${URL}, @type: 'URL' }
+{
+    ...
+    "type": ["SelectURL"],
+    "values": [
+       { "@id": "http://schema.org/Person", "@type": "rdfs:Class", name: 'Person', description: 'It's people!" },
+       { "@id": "http://schema.org/Organization", "@type": "rdfs:Class", name: 'Organization', description: 'It's not people!" },
+    ]
+},
 ```
+
+returns the selected object as defined and links it into the graph.
+
 -   Value: A control where a specified value is set for a property
 
 ```
