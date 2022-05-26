@@ -1,9 +1,17 @@
-
-  - [Metadata](#metadata)
-  - [Classes](#classes)
-    - [Class Definitions](#class-definitions)
-    - [Types](#types)
-  - [Enabled Classes](#enabled-classes)
+- [Metadata](#metadata)
+  - [warnMissingProperty](#warnmissingproperty)
+- [Classes](#classes)
+  - [Class Definitions](#class-definitions)
+  - [Types](#types)
+    - [Text](#text)
+    - [TextArea](#textarea)
+    - [Number](#number)
+    - [Date, DateTime, Time](#date-datetime-time)
+    - [Geo](#geo)
+    - [URL](#url)
+    - [Select, SelectURL, SelectObject](#select-selecturl-selectobject)
+    - [Value](#value)
+- [Enabled Classes](#enabled-classes)
 
 Describo profiles are a way to limit what your users can describe. By default, Describo makes
 available all of Schema.org. Often times we don't want to expose all of this to our users so
@@ -16,7 +24,8 @@ Profiles are composed of three main sections:
     "metadata": {
         "name": "NYINGARN Profile",
         "description": "A profile for the NYINGARN project",
-        "version": 0.1
+        "version": 0.1,
+        "warnMissingProperty": true
     },
     "classes": {
        ...
@@ -27,8 +36,14 @@ Profiles are composed of three main sections:
 
 ## Metadata
 
-The metadata section describes this profile. It must have `name,description and version` properties.
-Name and description can contain free text whilst version must be a number.
+The metadata section describes this profile. It must have
+`name,description, version, warnMissingProperty ` properties. Name and description can contain free
+text whilst version must be a number.
+
+### warnMissingProperty
+
+If a property is defined in an ro-crate but that property is not found in the current profile an
+error will be displayed. Use this to turn that error off.
 
 ## Classes
 
@@ -61,7 +76,7 @@ A class definition can be as simple as the following:
 }
 ```
 
--   The name of the class is the property name: e.g. `Dataset`
+-   The name of the class is the key: e.g. `Dataset`
 -   This class definition is set to `override`. This means the whole definition will come from this
     profile. If the definition was set to `inherit` Then the inputs defined here would be joined in
     with the inputs defined for a Dataset at schema.org. That is, `inherit` allows you to augment
@@ -85,16 +100,38 @@ array of classes like `["Person", "Organisation"]` or simple data types like
 
 The simple data types you can define for a type are as follows:
 
+#### Text
+
 -   Text: a simple text box
+
+#### TextArea
+
 -   TextArea: a simple text area box
+
+#### Number
+
 -   Number: A number input
+
+#### Date, DateTime, Time
+
 -   Date: A date input
 -   DateTime: A date time input
 -   Time: A time input
+
+#### Geo
+
+-   Geo: A geo selection input; allows selecting an area or a single point
+
+#### URL
+
 -   URL: Allows the user to input a URL and the component will return:
+
 ```
 { @id: ${URL}, @type: 'URL' }
 ```
+
+#### Select, SelectURL, SelectObject
+
 -   Select: A control where the user can select from a number of predefined options:
 
 ```
@@ -108,7 +145,8 @@ The simple data types you can define for a type are as follows:
 },
 ```
 
--   SelectURL: A control where the user can select from a number of predefined URLs and get back a URL object:
+-   SelectURL: A control where the user can select from a number of predefined URLs and get back a
+    URL object:
 
 ```
 {
@@ -120,7 +158,8 @@ The simple data types you can define for a type are as follows:
 },
 ```
 
--   SelectObject: A control where the user can select from a number of complete objects defined in the profile:
+-   SelectObject: A control where the user can select from a number of complete objects defined in
+    the profile:
 
 ```
 {
@@ -134,6 +173,8 @@ The simple data types you can define for a type are as follows:
 ```
 
 returns the selected object as defined and links it into the graph.
+
+#### Value
 
 -   Value: A control where a specified value is set for a property
 
