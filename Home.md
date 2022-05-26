@@ -32,6 +32,7 @@ Users authenticate to Describo via a number of methods. And once authenticated t
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
 * [Integrating describo online into owncloud](Integrating-Describo-Online-into-owncloud)
 * [Setting up an S3 backend session from an external service](Setting-up-an-S3-backend-session-from-another-application)
+* [Disabling profile and resource changes](Disabling-profile-and-resource-changes)
 
 ## Profiles - for Describo administrators
 
