@@ -2,7 +2,7 @@ If you've configured your Describo instance to talk to [reva backends](https://g
 
 ```
 "ui": {
-    "login": "okta",
+    "login": "reva",
     ...
 }
 
