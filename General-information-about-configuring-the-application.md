@@ -1,6 +1,6 @@
 Describo Online is driven by a configuration file. 
 
-If you just need a configuration to get started developing then use the following. This will disabled all authentication and allow you to browse your local computer as mounted into the API container.
+If you just need a configuration to get started developing then use the following. This will disable all authentication and allow you to browse your local computer as mounted into the API container.
 
 ```
 {
