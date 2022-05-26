@@ -25,6 +25,7 @@ Users authenticate to Describo via a number of methods. And once authenticated t
 * [Allowing ownCloud as a backend](Allowing-ownCloud-as-a-backend)
 * [Allowing S3 as a backend](Allowing-S3-as-a-backend-for-describo)
 * [Allowing Reva as a backend](Allowing-reva-as-a-backend-for-describo)
+* [Allowing the localhost backend](Allowing-localhost-as-a-backend)
 
 ### Integrating Describo into other services
 * [Integrating describo online into an external service](Integrating-Describo-Online-into-another-service)
