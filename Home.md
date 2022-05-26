@@ -19,6 +19,7 @@ Users authenticate to Describo via a number of methods. And once authenticated t
 ### Setting up authentication providers
 * [okta configuration](OKTA-configuration)
 * [reva configuration](Reva-configuration)
+* [Localhost configuration(Localhost-authentication)
 
 ### Setting up backends
 * [Microsoft OneDrive configuration](Microsoft-OneDrive-configuration)
