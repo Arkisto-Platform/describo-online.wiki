@@ -4,6 +4,14 @@ Describo Online is a tool to describe folders of content as [Research Object Cra
 
 This wiki describes how to develop, configure and use this application.
 
+## Conceptual Overview
+
+![Describo conceptual overview](https://user-images.githubusercontent.com/2639995/170394920-d0d91c57-3f25-4311-b152-06625dbfde24.jpg)
+
+The schematic above is a conceptual overview of Describo. Describo is an application that allows a user to create Research Object Crates on backend storage systems. Describo manages the data in a database and the data is sync'ed back to the storage on every change so the database can be completely wiped and no data is lost. An RO Crate in a folder on some storage is loaded into the database as required if it's not already there.
+
+Users authenticate to Describo via a number of methods. And once authenticated to describo, they can log into a storage provider if the administrator of describo allows them to access that provider.  
+
 ## Configuring the application
 
 When setting up a describo deployment, start from the [example configuration](https://github.com/Arkisto-Platform/describo-online/blob/master/configuration/example-configuration.json).
