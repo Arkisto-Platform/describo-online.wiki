@@ -52,23 +52,35 @@ req.headers = {
     Authorization: "Bearer xxx",
     "Content-Type": "application/json",
 }
-req.body = {
+req.body = JSON.stringify({
     email: "john@email.com",
     name: "John Citizen",
-    },
-    session: {
-        s3: {
-            provider: "Minio",
-            url: "https://{your s3 endpoint}",
-            folder: "development",
-            awsAccessKeyId: "set key here",
-            awsSecretAccessKey: "set secret here",
-            region: "us-east-1",
+    service: {
+        // s3: {
+        //     provider: "Minio",
+        //     url: "https://{your s3 endpoint}",
+        //     folder: "development",
+        //     awsAccessKeyId: "set key here",
+        //     awsSecretAccessKey: "set secret here",
+        //     region: "us-east-1",
+        // },
+        local: {
+            folder: "{{ /path/to/folder/on/api }}",
         },
+    },
+    configuration: {
+        allowProfileChange: false,
+        allowServiceChange: false,
+    },
+    profile: {
+        file: "schema.org",
     },
 }),
 
-In this example we're setting up an s3 backend session.
+
+In this example we're setting up a localhost backend session.
+
+Specifically, we're also turning off profile changes and service changes in the session for this user.
 ```
 
 -   The file
