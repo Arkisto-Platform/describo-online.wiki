@@ -16,7 +16,7 @@ And the form it should be POST'ed in is:
 POST: {
    "email": email,
    "name": name,
-   "session": {
+   "service": {
       "owncloud": {
           "user_id": user_id,
           "url": url,
