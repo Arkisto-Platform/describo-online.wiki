@@ -2,6 +2,7 @@
   - [Setting up the configuration for the external service](#setting-up-the-configuration-for-the-external-service)
   - [Setting up the external service to call describo](#setting-up-the-external-service-to-call-describo)
   - [Instrumenting describo to automatically select a profile](#instrumenting-describo-to-automatically-select-a-profile)
+  - [Instrumenting describo to disable resource and profile changes](#instrumenting-describo-to-disable-resource-and-profile-changes)
 - [Getting data back from Describo into your application](#getting-data-back-from-describo-into-your-application)
 - [Testing this out](#testing-this-out)
 
@@ -115,6 +116,12 @@ req.body = {
 Again, see
 [test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html)
 for an example to work from.
+
+### Instrumenting describo to disable resource and profile changes
+
+If you want to prevent the user from changing the selected resource or profile that your application
+has set then add the configuration object as defined above ensuring that you set
+`allowProfileChange` and `allowServiceChange` to false.
 
 ## Getting data back from Describo into your application
 
