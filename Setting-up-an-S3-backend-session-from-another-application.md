@@ -18,7 +18,7 @@ And the form it should be POST'ed in is:
 POST: {
    "email": email,
    "name": name,
-   "session": {
+   "service": {
       "s3": {
           "provider": provider,
           "url": url,
