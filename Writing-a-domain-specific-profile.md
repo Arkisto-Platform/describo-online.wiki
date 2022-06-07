@@ -164,7 +164,7 @@ The simple data types you can define for a type are as follows:
 ```
 {
     ...
-    "type": ["SelectURL"],
+    "type": ["SelectObject"],
     "values": [
        { "@id": "http://schema.org/Person", "@type": "rdfs:Class", name: 'Person', description: 'It's people!" },
        { "@id": "http://schema.org/Organization", "@type": "rdfs:Class", name: 'Organization', description: 'It's not people!" },
