@@ -197,6 +197,8 @@ those in this list.
 Describo supports the definition of UI layouts in profiles. By adding a top level key `layouts` and then defining the class and a layout for that class Describo can render a tabbed interface with the fields you define, and in the order in which you define them.
 
 This looks like:
+![Screen Shot 2022-07-20 at 4 33 04 pm](https://user-images.githubusercontent.com/2639995/179913042-35e2ebd5-2b36-4b35-b11a-aff3f3557c8c.png)
+
 
 
 ```
