@@ -210,10 +210,15 @@ This looks like:
         "Dataset": [
             { "name": "group1", "description": "", "inputs": ["location"] },
             { "name": "group2", "description": "", "inputs": ["contributor", "author", "depositor"] }
-        ]
+        ],
+        "Dataset, SoftwareSourceCode": [ ... ],
+        "Dataset, RepositoryObject": [ ... ]
+
     },
     "classes": {
     ...
 }
 
 In this example we are saying that entities of type `Dataset` should be rendered across two tabbed interfaces with the first containing one property `location` and the second three properties - contributor, author and depositor, in that order. If the profile defines other properties that are not listed in the layout they will be added to a final tab.
+
+Notice that you can also define layouts for entities with multiple types. Just be sure to sort the entity types and stringify (with comma space between types) as that's how the code will map the layouts.
