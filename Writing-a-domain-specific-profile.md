@@ -218,6 +218,7 @@ This looks like:
     "classes": {
     ...
 }
+```
 
 In this example we are saying that entities of type `Dataset` should be rendered across two tabbed interfaces with the first containing one property `location` and the second three properties - contributor, author and depositor, in that order. If the profile defines other properties that are not listed in the layout they will be added to a final tab.
 
