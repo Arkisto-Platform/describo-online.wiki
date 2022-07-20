@@ -12,6 +12,7 @@
     - [Select, SelectURL, SelectObject](#select-selecturl-selectobject)
     - [Value](#value)
 - [Enabled Classes](#enabled-classes)
+- [Layouts](#layouts)
 
 Describo profiles are a way to limit what your users can describe. By default, Describo makes
 available all of Schema.org. Often times we don't want to expose all of this to our users so
@@ -190,3 +191,29 @@ returns the selected object as defined and links it into the graph.
 
 An array of classes that the user can use. Users will not be allowed to create classes other than
 those in this list.
+
+## Layouts
+
+Describo supports the definition of UI layouts in profiles. By adding a top level key `layouts` and then defining the class and a layout for that class Describo can render a tabbed interface with the fields you define, and in the order in which you define them.
+
+This looks like:
+
+
+```
+"metadata": {
+        "name": "Describo Test Profile w/ groups",
+        "description": "A profile with entries for each of the supported datatypes",
+        "version": 0.1,
+        "warnMissingProperty": true
+    },
+    "layouts": {
+        "Dataset": [
+            { "name": "group1", "description": "", "inputs": ["location"] },
+            { "name": "group2", "description": "", "inputs": ["contributor", "author", "depositor"] }
+        ]
+    },
+    "classes": {
+    ...
+}
+
+In this example we are saying that entities of type `Dataset` should be rendered across two tabbed interfaces with the first containing one property `location` and the second three properties - contributor, author and depositor, in that order. If the profile defines other properties that are not listed in the layout they will be added to a final tab.
