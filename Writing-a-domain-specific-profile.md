@@ -13,6 +13,7 @@
     - [Value](#value)
 - [Enabled Classes](#enabled-classes)
 - [Layouts](#layouts)
+  - [Hide Layouts](#hide-layouts)
 
 Describo profiles are a way to limit what your users can describe. By default, Describo makes
 available all of Schema.org. Often times we don't want to expose all of this to our users so
@@ -194,7 +195,9 @@ those in this list.
 
 ## Layouts
 
-Describo supports the definition of UI layouts in profiles. By adding a top level key `layouts` and then defining the class and a layout for that class Describo can render a tabbed interface with the fields you define, and in the order in which you define them.
+Describo supports the definition of UI layouts in profiles. By adding a top level key `layouts` and
+then defining the class and a layout for that class Describo can render a tabbed interface with the
+fields you define, and in the order in which you define them.
 
 This looks like:
 ![Screen Shot 2022-07-20 at 4 33 04 pm](https://user-images.githubusercontent.com/2639995/179913042-35e2ebd5-2b36-4b35-b11a-aff3f3557c8c.png)
@@ -222,6 +225,36 @@ To configure this update your profile as follows:
 }
 ```
 
-In this example we are saying that entities of type `Dataset` should be rendered across two tabbed interfaces with the first containing one property `location` and the second three properties - contributor, author and depositor, in that order. If the profile defines other properties that are not listed in the layout they will be added to a final tab.
+In this example we are saying that entities of type `Dataset` should be rendered across two tabbed
+interfaces with the first containing one property `location` and the second three properties -
+contributor, author and depositor, in that order. If the profile defines other properties that are
+not listed in the layout they will be added to a final tab.
 
-Notice that you can also define layouts for entities with multiple types. Just be sure to sort the entity types and stringify (with comma space between types) as that's how the code will map the layouts.
+Notice that you can also define layouts for entities with multiple types. Just be sure to sort the
+entity types and stringify (with comma space between types) as that's how the code will map the
+layouts.
+
+### Hide Layouts
+
+When layouts are defined, you can also hide specific properties from the user. Just add a top level
+property `hide` as follows (it follows the same format as the layout property):
+
+```
+"metadata": {
+        "name": "Describo Test Profile w/ groups",
+        "description": "A profile with entries for each of the supported datatypes",
+        "version": 0.1,
+        "warnMissingProperty": true
+    },
+    "hide": {
+        "Dataset: ['location'],
+        "Dataset, SoftwareSourceCode": [ ... ],
+        "Dataset, RepositoryObject": [ ... ]
+    }
+    "layouts": {
+        "Dataset": [
+            { "name": "group1", "description": "", "inputs": ["location"] },
+            { "name": "group2", "description": "", "inputs": ["contributor", "author", "depositor"] }
+        ],
+    ...
+```
