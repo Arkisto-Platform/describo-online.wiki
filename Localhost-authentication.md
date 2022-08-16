@@ -1,9 +1,27 @@
-Describo has a special mode where by authentication is turned off. This is useful for development or local usage but should never be used on a publically available instance.
+Describo has a special mode where authentication is turned off. This is useful for development or local usage but should never be used on a publically available instance. If you just need a configuration to get started developing then use the following. 
+
 
 ```
-"ui": {
-    "login": "localhost",
-    ...
+{
+    "ui": {
+        "siteName": "Arkisto Platform - Describo",
+        "logo": "http://www.researchobject.org/ro-crate/assets/img/ro-crate.svg",
+        "login": "localhost",
+        "services": {
+            "localhost": true
+        },
+        "maxSessionLifetime": "86400",
+        "maxEntitiesPerTemplate": "100"
+    },
+    "api": {
+        "port": 8080,
+        "periodicProcessInterval": 300,
+        "cleanupCollections": { "days": 3 },
+        "typeDefinitions": "https://raw.githubusercontent.com/Arkisto-Platform/arkisto-type-definitions/master/types/type-definitions.json",
+        "typeDefinitionsLookup": "https://raw.githubusercontent.com/Arkisto-Platform/arkisto-type-definitions/master/types/type-definitions-lookup.json",
+        "session": { "lifetime": { "hours": 5 }, "secret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" },
+        "services": {},
+        "applications": []
+    }
 }
-
 ```
