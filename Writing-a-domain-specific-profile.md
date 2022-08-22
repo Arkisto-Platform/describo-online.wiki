@@ -13,7 +13,7 @@
     - [Value](#value)
 - [Enabled Classes](#enabled-classes)
 - [Layouts](#layouts)
-  - [Hide Layouts](#hide-layouts)
+  - [Hide Layout Properties](#hide-layout-properties)
 
 Describo profiles are a way to limit what your users can describe. By default, Describo makes
 available all of Schema.org. Often times we don't want to expose all of this to our users so
@@ -234,7 +234,7 @@ Notice that you can also define layouts for entities with multiple types. Just b
 entity types and stringify (with comma space between types) as that's how the code will map the
 layouts.
 
-### Hide Layouts
+### Hide Layout Properties
 
 When layouts are defined, you can also hide specific properties from the user. Just add a top level
 property `hide` as follows (it follows the same format as the layout property):
