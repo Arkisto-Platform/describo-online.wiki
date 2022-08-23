@@ -107,7 +107,7 @@ for the session. The form is:
 req.body = {
     email: "john@email.com",
     name: "John Citizen",
-    },
+    ...
     profile: {
         file: "nyingarn-profile.json",
     },
@@ -129,7 +129,7 @@ describo api server. The form is as follows
 req.body = {
     email: "john@email.com",
     name: "John Citizen",
-    },
+    ...
     profile: {
         inline: {
             // the profile goes here
@@ -142,7 +142,7 @@ Again, see
 [test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html)
 for an example to work from.
 
-If your session setup has a both `file` and `inline` defined in the profile key then inline is used
+If your session setup has both `file` and `inline` defined in the profile key then inline is used
 in preference.
 
 ## Instrumenting describo to disable resource and profile changes
