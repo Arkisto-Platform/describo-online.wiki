@@ -2,16 +2,17 @@
   - [Setting up the configuration for the external service](#setting-up-the-configuration-for-the-external-service)
   - [Setting up the external service to call describo](#setting-up-the-external-service-to-call-describo)
   - [Instrumenting describo to automatically select a profile](#instrumenting-describo-to-automatically-select-a-profile)
+  - [Passing a profile to describo during session setup](#passing-a-profile-to-describo-during-session-setup)
   - [Instrumenting describo to disable resource and profile changes](#instrumenting-describo-to-disable-resource-and-profile-changes)
 - [Getting data back from Describo into your application](#getting-data-back-from-describo-into-your-application)
 - [Testing this out](#testing-this-out)
 
-## Configuring Describo to allow another service to setup a user session
+# Configuring Describo to allow another service to setup a user session
 
 Describo Online can function in a mode where authentication is effectively delegated to another
-service. In this mode, okta auth is bypassed for a given session.
+service. In this mode, all authentication is bypassed for a given session.
 
-### Setting up the configuration for the external service
+## Setting up the configuration for the external service
 
 The describo configuration to allow another service to instrument it is as follows:
 
@@ -36,7 +37,7 @@ The describo configuration to allow another service to instrument it is as follo
     be an array of objects each with a property `name` set to the full qualified domain name of the
     service and a property `secret` set to some long, random string.
 
-### Setting up the external service to call describo
+## Setting up the external service to call describo
 
 -   In order to bypass okta, your service must first POST to
     `https://{describo-online}/api/session/application` a JSON object
@@ -97,7 +98,7 @@ Specifically, we're also turning off profile changes and service changes in the 
 -   The application secret is not stored in the DB so it can be changed at anytime by changing in
     the configuration file and restarting describo online.
 
-### Instrumenting describo to automatically select a profile
+## Instrumenting describo to automatically select a profile
 
 If your service also includes the `profile` key in the body describo will try to load that profile
 for the session. The form is:
@@ -113,23 +114,50 @@ req.body = {
 }),
 ```
 
+Ensure you have the profile installed on the API server.
+
 Again, see
 [test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html)
 for an example to work from.
 
-### Instrumenting describo to disable resource and profile changes
+## Passing a profile to describo during session setup
+
+You can also pass a profile to describo directly - that is, rather than loading one from the
+describo api server. The form is as follows
+
+```
+req.body = {
+    email: "john@email.com",
+    name: "John Citizen",
+    },
+    profile: {
+        inline: {
+            // the profile goes here
+        },
+    },
+}),
+```
+
+Again, see
+[test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html)
+for an example to work from.
+
+If your session setup has a both `file` and `inline` defined in the profile key then inline is used
+in preference.
+
+## Instrumenting describo to disable resource and profile changes
 
 If you want to prevent the user from changing the selected resource or profile that your application
 has set then add the configuration object as defined above ensuring that you set
 `allowProfileChange` and `allowServiceChange` to false.
 
-## Getting data back from Describo into your application
+# Getting data back from Describo into your application
 
 Describo can POST the crate back to your application whenever it saves the data back to disk. To
 configure this capability add a section `postCrateTo` into your application configuration as per the
 example. Set the headers section as your service requires them - Describo will use them as is.
 
-## Testing this out
+# Testing this out
 
 There is a file called
 [test-iframe-mode.html](https://github.com/Arkisto-Platform/describo-online/blob/master/test-iframe-mode.html)
