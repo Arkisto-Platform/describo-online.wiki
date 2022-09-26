@@ -32,7 +32,7 @@ Here's an example:
 api_1   | {
 api_1   |   "email": "not@valid.tld",
 api_1   |   "name": "admin",
-api_1   |   "session": {
+api_1   |   "service": {
 api_1   |     "owncloud": {
 api_1   |       "user_id": "admin",
 api_1   |       "url": "http://owncloud_server:8080/remote.php/dav",
